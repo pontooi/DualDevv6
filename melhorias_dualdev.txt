@@ -1,0 +1,96 @@
+================================================================================
+              ESTRATÉGIA DUALDEV — RESUMO PRÁTICO PARA USO REAL
+================================================================================
+
+0. VISÃO GERAL DO DUALDEV
+- O que é: Academia online e laboratório de código gratuito que roda 100% no
+  navegador (sem precisar baixar nem configurar nada). Junta 5 trilhas (Java,
+  Python, JavaScript, HTML5 e CSS3), 100 exercícios guiados, verificação
+  instantânea, XP/conquistas e Playground Livre com visualização web ao vivo.
+- Pra quem é: Iniciantes absolutos que estão escrevendo as primeiras linhas de
+  código, estudantes de ensino médio/técnico ou faculdade que querem praticar
+  para provas, pessoas em transição de carreira e professores que precisam de
+  uma ferramenta leve para usar em laboratório com a turma.
+- Idade do público-alvo: Principalmente jovens e adultos de 14 a 35 anos
+  (pico entre 16 e 25 anos — ensino médio, técnico, graduação e primeiros
+  passos no mercado de tecnologia).
+
+1. METAS (SMART)
+- Meta principal: Levar novos alunos a completarem pelo menos 3 lições na
+  primeira semana e atingirem 100 usuários ativos em 60 dias.
+- Objetivo no site: Fazer qualquer pessoa rodar seu primeiro código em menos
+  de 1 minuto, sem instalar programas.
+
+2. PERSONAS (QUEM USA O DUALDEV)
+- Lucas (17 anos, iniciante/estudante): Usa PC simples ou celular, trava na
+  instalação de programas e precisa ver o código funcionando na hora.
+- Mariana (22 anos, faculdade/transição): Quer praticar lógica, HTML e CSS
+  com desafios graduais e correção automática sem depender de ninguém.
+- Prof. Carlos (38 anos, docente): Precisa de uma ferramenta grátis e rápida
+  para abrir direto no navegador do laboratório e passar tarefas à turma.
+
+3. JORNADA DO USUÁRIO
+1. Descoberta: Encontra o link pelo GitHub, indicação da turma ou busca.
+2. Primeiro contato: Abre a tela Início e escolhe uma das 5 trilhas.
+3. Ação rápida: Entra na Academia ou Playground e aperta "Executar".
+4. Evolução: Ganha XP, desbloqueia conquistas e vê sites ao vivo no HTML/CSS.
+5. Hábito: Volta para completar as 100 atividades e indica para colegas.
+
+4. TÓPICOS DO CONTEÚDO
+- Java: Lógica estruturada, classes, loops e arrays.
+- Python: Sintaxe simples, listas, funções e módulos básicos.
+- JavaScript: Lógica moderna para web e manipulação de dados.
+- HTML5 & CSS3: Criação de páginas reais e visualização visual ao vivo.
+
+5. CONTEÚDO (QUALIDADE E FORMATO)
+- Estrutura padrão em toda aula: explicação objetiva + código de exemplo +
+  missão prática + dica rápida + botão de ação (Verificar / Executar).
+- Linguagem simples em português, leitura rápida (escaneável) e foco total em
+  praticar digitando sem textos longos ou termos confusos.
+- Exemplo no site: em HTML/CSS, o aluno lê a teoria curta na esquerda, edita
+  na direita e vê a página ganhando forma ao vivo na mesma tela.
+
+6. DISTRIBUIÇÃO (COMO CHEGAR NAS PESSOAS)
+- GitHub Pages (link direto acessível em qualquer PC ou celular).
+- Vídeos curtos (Reels/TikTok/Shorts) mostrando código rodando em 1 clique.
+- Compartilhamento direto em grupos de estudo, salas de aula e WhatsApp.
+
+7. PERSONALIZAÇÃO POR OBJETIVO
+- Quer criar sites e visual? -> Começa por HTML5 e CSS3 (Visualização Web).
+- Quer aprender lógica de programação? -> Começa por Python ou Java.
+- Quer treinar livremente? -> Vai direto para o Playground Livre.
+
+8. SEO (PARA SER ENCONTRADO NO GOOGLE)
+- Título e descrição claros no index.html e README.md usando termos que os
+  alunos pesquisam ("aprender programação online grátis", "playground python
+  html css no navegador").
+- Tags Open Graph para o link gerar prévia bonita ao ser enviado no WhatsApp.
+
+9. ENGAJAMENTO
+- Gamificação simples: cada exercício aprovado dá XP, sobe de nível e libera
+  missões e insígnias na aba Conquistas.
+- Botões claros de próxima ação ("Verificar", "Visualização Web", "Próxima").
+
+10. INTERAÇÃO E MELHORIA CONTÍNUA (ITERAÇÃO)
+- Interação no uso: Editor com auto-tab, snippets no Tab, terminal em tempo
+  real e prévia visual responsiva (Desktop/Mobile) para HTML e CSS.
+- Melhoria contínua: Observar onde os alunos mais erram nos exercícios,
+  ajustar os enunciados confusos e atualizar as lições com base no feedback.
+
+11. TENDÊNCIAS APLICADAS AO DUALDEV
+- Alta prioridade: Aulas rápidas (microlearning), zero instalação/privacidade
+  (tudo roda no navegador), uso leve em qualquer dispositivo e compartilhamento
+  de códigos do Playground entre colegas.
+- Sem excessos: Foco apenas no que ajuda o aluno a aprender e testar código
+  mais rápido.
+
+12. CONCORRÊNCIA (COMO O DUALDEV SE DIFERENCIA)
+- O que os concorrentes fazem (W3Schools, Codecademy, SoloLearn, Replit):
+  muitos estão em inglês, cobram assinatura para liberar exercícios/testes,
+  exigem cadastro obrigatório ou dependem de servidores pesados/lentos.
+- Onde o DualDev ganha (lacuna explorada):
+  1. 100% em português, gratuito e sem login obrigatório para começar.
+  2. Execução local instantânea no navegador (Java, Python, JS, HTML e CSS).
+  3. Junta 100 exercícios com correção automática + Playground Livre + prévia
+     web ao vivo no mesmo lugar, pensado para iniciantes e salas de aula.
+================================================================================

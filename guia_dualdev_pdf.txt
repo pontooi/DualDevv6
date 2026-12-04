@@ -1,0 +1,20 @@
+GUIA DO DUALDEV ACADEMY — APRENDENDO PROGRAMAÇÃO NA PRÁTICA
+
+1. O que é o DualDev Academy?
+O DualDev Academy é uma plataforma educacional gratuita que permite aprender e praticar programação diretamente no navegador, sem instalar nenhum programa. Ele reúne 5 trilhas (Java, Python, JavaScript, HTML5 e CSS3), 100 desafios interativos e visualização de sites ao vivo.
+
+2. Por que ele importa?
+• Elimina a barreira técnica inicial: você digita e executa código em segundos, no PC ou celular.
+• Traz 100 exercícios práticos com correção automática e dicas claras em português.
+• Mostra o resultado em tempo real no terminal e na prévia web ao vivo de HTML e CSS.
+
+3. O que você pode fazer?
+• Escolher uma das 5 trilhas na Academia e resolver os desafios no editor com auto-tab e snippets.
+• Testar ideias livremente no Playground Livre, alternando entre visualização Desktop e Mobile.
+• Acumular pontos de experiência (XP), subir de nível e desbloquear conquistas.
+
+4. Saiba mais
+• Plataforma Online: https://pontooi.github.io/DualDev/
+• Repositório no GitHub: https://github.com/Pontooi/DualDev
+
+Material oficial de apoio do projeto DualDev Academy (Educação & Tecnologia).

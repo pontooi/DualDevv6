@@ -1,0 +1,23 @@
+# Dependências
+node_modules/
+/.pnp
+.pnp.js
+
+# Produção e compilação
+build/
+dist/
+coverage/
+
+# AI Studio e artefatos de ambiente
+.aistudio/
+.aistudio
+/public/assets/aistudio/
+
+# Arquivos do Sistema Operacional
+.DS_Store
+*.log
+Thumbs.db
+
+# Variáveis de ambiente
+.env*
+!.env.example
